@@ -95,7 +95,7 @@
       <string>uni2013</string>
       <string>uni2014</string>
       <string>uni002D</string>
-      <string>uni0020</string>
+      <string>space</string>
       <string>uni2212</string>
       <string>uni0025</string>
       <string>uni002B</string>
@@ -472,6 +472,16 @@
       <string>uni0328</string>
       <string>uni0456.dless</string>
       <string>uni012F.dless</string>
+      <string>caron.alt</string>
+      <string>uni2028</string>
+      <string>uni2029</string>
+      <string>uni012C</string>
+      <string>uni014E</string>
+      <string>uni016C</string>
+      <string>uni012D</string>
+      <string>uni014F</string>
+      <string>uni016D</string>
+      <string>uni02BB</string>
     </array>
     <key>public.openTypeMeta</key>
     <dict>

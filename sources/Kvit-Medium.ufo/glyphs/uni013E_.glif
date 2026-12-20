@@ -3,17 +3,7 @@
   <advance width="350"/>
   <unicode hex="013E"/>
   <outline>
-    <contour>
-      <point x="72" y="708" type="line"/>
-      <point x="166" y="708" type="line"/>
-      <point x="166" y="0" type="line"/>
-      <point x="72" y="0" type="line"/>
-    </contour>
-    <contour>
-      <point x="246" y="708" type="line"/>
-      <point x="334" y="708" type="line"/>
-      <point x="280" y="580" type="line"/>
-      <point x="220" y="580" type="line"/>
-    </contour>
+    <component base="l"/>
+    <component base="caron.alt" xOffset="188"/>
   </outline>
 </glyph>

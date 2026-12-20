@@ -3,46 +3,7 @@
   <advance width="763"/>
   <unicode hex="010F"/>
   <outline>
-    <contour>
-      <point x="450" y="708" type="line"/>
-      <point x="564" y="708" type="line"/>
-      <point x="564" y="0" type="line"/>
-      <point x="450" y="0" type="line"/>
-      <point x="450" y="50" type="line"/>
-      <point x="387" y="-8"/>
-      <point x="289" y="-8" type="qcurve"/>
-      <point x="179" y="-8"/>
-      <point x="106" y="65" type="qcurve"/>
-      <point x="33" y="138"/>
-      <point x="33" y="368"/>
-      <point x="106" y="440" type="qcurve"/>
-      <point x="179" y="513"/>
-      <point x="289" y="513" type="qcurve"/>
-      <point x="387" y="513"/>
-      <point x="450" y="455" type="qcurve"/>
-    </contour>
-    <contour>
-      <point x="450" y="253" type="qcurve"/>
-      <point x="450" y="331"/>
-      <point x="412" y="370" type="qcurve"/>
-      <point x="374" y="408"/>
-      <point x="297" y="408" type="qcurve"/>
-      <point x="222" y="408"/>
-      <point x="185" y="370" type="qcurve"/>
-      <point x="148" y="332"/>
-      <point x="148" y="174"/>
-      <point x="185" y="135" type="qcurve"/>
-      <point x="222" y="97"/>
-      <point x="297" y="97" type="qcurve"/>
-      <point x="374" y="97"/>
-      <point x="412" y="135" type="qcurve"/>
-      <point x="450" y="174"/>
-    </contour>
-    <contour>
-      <point x="644" y="708" type="line"/>
-      <point x="747" y="708" type="line"/>
-      <point x="691" y="573" type="line"/>
-      <point x="618" y="573" type="line"/>
-    </contour>
+    <component base="d"/>
+    <component base="caron.alt" xOffset="586"/>
   </outline>
 </glyph>

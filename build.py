@@ -1,5 +1,6 @@
 """Compile the editable static UFOs. No original binary fonts required."""
 from pathlib import Path
+from fontTools.otlLib.builder import buildStatTable
 from ufoLib2 import Font
 from ufo2ft import compileTTF
 
@@ -39,6 +40,15 @@ def build(path):
             font["hmtx"][glyph.name] = (width, left + delta)
         if glyph.lib.get('org.kvit.overlap'):
             font['glyf'][glyph.name].flags[0] |= 64
+    weight = {"value": font["OS/2"].usWeightClass, "name": ufo.info.styleName}
+    if weight["value"] == 400:
+        weight.update(flags=2, linkedValue=700)
+    buildStatTable(font, [
+        dict(tag="wght", name="Weight", values=[weight]),
+        dict(tag="ital", name="Italic", values=[
+            dict(value=0, name="Roman", flags=2, linkedValue=1)
+        ]),
+    ])
     font.recalcTimestamp = False
     font['head'].modified = font['head'].created
     info = ufo.info

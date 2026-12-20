@@ -66,6 +66,8 @@
     <string>c.glif</string>
     <key>caron</key>
     <string>caron.glif</string>
+    <key>caron.alt</key>
+    <string>caron.alt.glif</string>
     <key>cedilla</key>
     <string>cedilla.glif</string>
     <key>circumflex</key>
@@ -124,14 +126,14 @@
     <string>ring.glif</string>
     <key>s</key>
     <string>s.glif</string>
+    <key>space</key>
+    <string>space.glif</string>
     <key>spacingtilde</key>
     <string>spacingtilde.glif</string>
     <key>t</key>
     <string>t.glif</string>
     <key>u</key>
     <string>u.glif</string>
-    <key>uni0020</key>
-    <string>uni0020.glif</string>
     <key>uni0021</key>
     <string>uni0021.glif</string>
     <key>uni0022</key>
@@ -462,6 +464,10 @@
     <string>uni012A_.glif</string>
     <key>uni012B</key>
     <string>uni012B_.glif</string>
+    <key>uni012C</key>
+    <string>uni012C_.glif</string>
+    <key>uni012D</key>
+    <string>uni012D_.glif</string>
     <key>uni012E</key>
     <string>uni012E_.glif</string>
     <key>uni012F</key>
@@ -508,6 +514,10 @@
     <string>uni014C_.glif</string>
     <key>uni014D</key>
     <string>uni014D_.glif</string>
+    <key>uni014E</key>
+    <string>uni014E_.glif</string>
+    <key>uni014F</key>
+    <string>uni014F_.glif</string>
     <key>uni0150</key>
     <string>uni0150.glif</string>
     <key>uni0151</key>
@@ -548,6 +558,10 @@
     <string>uni016A_.glif</string>
     <key>uni016B</key>
     <string>uni016B_.glif</string>
+    <key>uni016C</key>
+    <string>uni016C_.glif</string>
+    <key>uni016D</key>
+    <string>uni016D_.glif</string>
     <key>uni016E</key>
     <string>uni016E_.glif</string>
     <key>uni016F</key>
@@ -592,6 +606,8 @@
     <string>uni021B_.glif</string>
     <key>uni0237</key>
     <string>uni0237.glif</string>
+    <key>uni02BB</key>
+    <string>uni02B_B_.glif</string>
     <key>uni02BC</key>
     <string>uni02B_C_.glif</string>
     <key>uni0300</key>
@@ -804,6 +820,10 @@
     <string>uni2022.glif</string>
     <key>uni2026</key>
     <string>uni2026.glif</string>
+    <key>uni2028</key>
+    <string>uni2028.glif</string>
+    <key>uni2029</key>
+    <string>uni2029.glif</string>
     <key>uni2032</key>
     <string>uni2032.glif</string>
     <key>uni2033</key>

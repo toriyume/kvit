@@ -70,10 +70,18 @@
 		<key>w</key>
 		<integer>-20</integer>
 	</dict>
-	<key>uni0020</key>
+	<key>space</key>
 	<dict>
+		<key>uni003C</key>
+		<integer>-59</integer>
+		<key>uni003E</key>
+		<integer>-59</integer>
 		<key>uni00D7</key>
 		<integer>-60</integer>
+		<key>uni2264</key>
+		<integer>-62</integer>
+		<key>uni2265</key>
+		<integer>-62</integer>
 	</dict>
 	<key>uni0023</key>
 	<dict>
@@ -382,6 +390,16 @@
 		<key>uni2116</key>
 		<integer>6</integer>
 	</dict>
+	<key>uni003C</key>
+	<dict>
+		<key>space</key>
+		<integer>-59</integer>
+	</dict>
+	<key>uni003E</key>
+	<dict>
+		<key>space</key>
+		<integer>-59</integer>
+	</dict>
 	<key>uni0040</key>
 	<dict>
 		<key>uni0030</key>
@@ -564,7 +582,7 @@
 	</dict>
 	<key>uni00D7</key>
 	<dict>
-		<key>uni0020</key>
+		<key>space</key>
 		<integer>-60</integer>
 	</dict>
 	<key>uni00EE</key>
@@ -2223,6 +2241,16 @@
 		<integer>-2</integer>
 		<key>uni0491</key>
 		<integer>-2</integer>
+	</dict>
+	<key>uni2264</key>
+	<dict>
+		<key>space</key>
+		<integer>-63</integer>
+	</dict>
+	<key>uni2265</key>
+	<dict>
+		<key>space</key>
+		<integer>-63</integer>
 	</dict>
 	<key>v</key>
 	<dict>

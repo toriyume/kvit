@@ -3,19 +3,7 @@
   <advance width="516"/>
   <unicode hex="013D"/>
   <outline>
-    <contour>
-      <point x="34" y="708" type="line"/>
-      <point x="114" y="708" type="line"/>
-      <point x="114" y="78" type="line"/>
-      <point x="482" y="78" type="line"/>
-      <point x="482" y="0" type="line"/>
-      <point x="34" y="0" type="line"/>
-    </contour>
-    <contour>
-      <point x="194" y="708" type="line"/>
-      <point x="270" y="708" type="line"/>
-      <point x="218" y="586" type="line"/>
-      <point x="168" y="586" type="line"/>
-    </contour>
+    <component base="L"/>
+    <component base="caron.alt" xOffset="136"/>
   </outline>
 </glyph>
