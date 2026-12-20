@@ -41,9 +41,9 @@
 	<key>openTypeNameLicenseURL</key>
 	<string>https://openfontlicense.org</string>
 	<key>openTypeNameUniqueID</key>
-	<string>0.363;NONE;Kvit-Regular</string>
+	<string>1.000;NONE;Kvit-Regular</string>
 	<key>openTypeNameVersion</key>
-	<string>Version 0.363</string>
+	<string>Version 1.000</string>
 	<key>openTypeOS2CodePageRanges</key>
 	<array>
 		<integer>0</integer>
@@ -110,9 +110,9 @@
 	<key>unitsPerEm</key>
 	<integer>1000</integer>
 	<key>versionMajor</key>
-	<integer>0</integer>
+	<integer>1</integer>
 	<key>versionMinor</key>
-	<integer>363</integer>
+	<integer>0</integer>
 	<key>xHeight</key>
 	<integer>500</integer>
 </dict>

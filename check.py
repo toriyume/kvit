@@ -39,6 +39,10 @@ def check_family():
             require(names.getBestFamilyName() == "Kvit" and names.getBestSubFamilyName() == style, name)
             require(font["OS/2"].usWeightClass == weight, f"{name} weight")
             require(names.getDebugName(0) == (ROOT / "OFL.txt").read_text().splitlines()[0], name)
+            require(names.getDebugName(5) == "Version 1.000" and font["head"].fontRevision == 1.0,
+                    f"{name} release version")
+            require(names.getDebugName(3) == f"1.000;{font['OS/2'].achVendID};Kvit-{style}",
+                    f"{name} unique identifier")
             versions.add(names.getDebugName(5))
             cmap = font.getBestCmap()
             require(cmap.get(32) == "space", f"{name} space glyph")
@@ -82,24 +86,12 @@ def check_report(path, version):
                     message = result.get("message", "")
                     require("en_Latn" not in message and "uk_Cyrl" not in message,
                             "English or Ukrainian shaping regression")
-    seen = set()
-    known = set()
-    for c in checks:
-        if c["check_id"] == "googlefonts/name/version_format":
-            seen.add(Path(c["filename"]).name)
-        if c["worst_status"] in {"FAIL", "ERROR", "FATAL"}:
-            name = Path(c["filename"]).name
-            require(c["check_id"] == "googlefonts/name/version_format" and
-                    c["worst_status"] == "FAIL" and version == "Version 0.363" and
-                    name in FILES and c["subresults"] and
-                    all(s["code"] == "bad-version-strings" and f'"{version}"' in s["message"]
-                        for s in c["subresults"]), f"Unexpected failure {name} {c['check_id']}")
-            known.add(name)
-    require(seen == FILES, "Incomplete Google Fonts report")
-    require(not counts.get("ERROR") and not counts.get("FATAL") and
-            counts.get("FAIL", 0) == len(known), "Unaccounted findings")
-    if known:
-        print(f"::warning::{len(known)} pre-release version failures. Not ready for submission.")
+    seen = {Path(c["filename"]).name for c in checks
+            if c["check_id"] == "googlefonts/name/version_format" and c["worst_status"] == "PASS"}
+    require(seen == FILES, "Missing or invalid version checks")
+    require(not any(counts.get(k) for k in ("FAIL", "ERROR", "FATAL")), "Release checks failed")
+    require(all(c["worst_status"] not in {"FAIL","ERROR","FATAL"} for c in checks),
+            "Unexpected failing check")
 
 
 if __name__ == "__main__":

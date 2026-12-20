@@ -31,8 +31,7 @@
       <point x="579" y="596"/>
       <point x="579" y="483" type="qcurve"/>
       <point x="579" y="322"/>
-      <point x="457" y="277" type="qcurve"/>
-      <point x="455" y="262" type="line"/>
+      <point x="440" y="271" type="qcurve"/>
       <point x="575" y="193"/>
     </contour>
     <contour>

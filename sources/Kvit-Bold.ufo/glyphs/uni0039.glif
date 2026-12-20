@@ -5,8 +5,7 @@
   <outline>
     <contour>
       <point x="320" y="0" type="line"/>
-      <point x="191" y="0" type="line"/>
-      <point x="175" y="31" type="line"/>
+      <point x="175" y="0" type="line"/>
       <point x="343" y="227" type="line"/>
       <point x="325" y="225"/>
       <point x="307" y="225" type="qcurve"/>

@@ -5,7 +5,6 @@
   <anchor x="265" y="560" name="base0301"/>
   <outline>
     <contour>
-      <point x="34" y="15" type="line"/>
       <point x="164" y="201" type="line"/>
       <point x="117" y="218"/>
       <point x="91" y="249" type="qcurve"/>
@@ -25,7 +24,7 @@
       <point x="382" y="164" type="line"/>
       <point x="283" y="179" type="line"/>
       <point x="160" y="0" type="line"/>
-      <point x="42" y="0" type="line"/>
+      <point x="34" y="0" type="line"/>
     </contour>
     <contour>
       <point x="382" y="262" type="line"/>
