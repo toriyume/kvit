@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0300" format="2">
+  <unicode hex="0300"/>
+  <anchor x="0" y="0" name="_base0301"/>
+  <anchor x="0" y="0" name="_stack"/>
+  <anchor x="0" y="164" name="stack"/>
+  <outline>
+    <contour>
+      <point x="-96" y="122" type="line"/>
+      <point x="2" y="122" type="line"/>
+      <point x="81" y="0" type="line"/>
+      <point x="13" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

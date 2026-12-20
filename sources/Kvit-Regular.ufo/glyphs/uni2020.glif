@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2020" format="2">
+  <advance width="480"/>
+  <unicode hex="2020"/>
+  <outline>
+    <contour>
+      <point x="44" y="534" type="line"/>
+      <point x="206" y="534" type="line"/>
+      <point x="206" y="708" type="line"/>
+      <point x="274" y="708" type="line"/>
+      <point x="274" y="534" type="line"/>
+      <point x="436" y="534" type="line"/>
+      <point x="436" y="469" type="line"/>
+      <point x="274" y="469" type="line"/>
+      <point x="261" y="0" type="line"/>
+      <point x="219" y="0" type="line"/>
+      <point x="206" y="469" type="line"/>
+      <point x="44" y="469" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni20B1" format="2">
+  <advance width="677"/>
+  <unicode hex="20B1"/>
+  <outline>
+    <contour>
+      <point x="78" y="0" type="line"/>
+      <point x="78" y="365" type="line"/>
+      <point x="34" y="365" type="line"/>
+      <point x="34" y="428" type="line"/>
+      <point x="78" y="428" type="line"/>
+      <point x="78" y="485" type="line"/>
+      <point x="34" y="485" type="line"/>
+      <point x="34" y="548" type="line"/>
+      <point x="78" y="548" type="line"/>
+      <point x="78" y="708" type="line"/>
+      <point x="339" y="708" type="line"/>
+      <point x="545" y="708"/>
+      <point x="588" y="548" type="qcurve"/>
+      <point x="643" y="548" type="line"/>
+      <point x="643" y="485" type="line"/>
+      <point x="598" y="485" type="line"/>
+      <point x="599" y="471"/>
+      <point x="599" y="442"/>
+      <point x="598" y="428" type="qcurve"/>
+      <point x="643" y="428" type="line"/>
+      <point x="643" y="365" type="line"/>
+      <point x="588" y="365" type="line"/>
+      <point x="545" y="205"/>
+      <point x="339" y="205" type="qcurve"/>
+      <point x="183" y="205" type="line"/>
+      <point x="183" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="493" y="428" type="line"/>
+      <point x="494" y="442"/>
+      <point x="494" y="471"/>
+      <point x="493" y="485" type="qcurve"/>
+      <point x="183" y="485" type="line"/>
+      <point x="183" y="428" type="line"/>
+    </contour>
+    <contour>
+      <point x="475" y="548" type="line"/>
+      <point x="440" y="615"/>
+      <point x="339" y="615" type="qcurve"/>
+      <point x="183" y="615" type="line"/>
+      <point x="183" y="548" type="line"/>
+    </contour>
+    <contour>
+      <point x="475" y="365" type="qcurve"/>
+      <point x="183" y="365" type="line"/>
+      <point x="183" y="298" type="line"/>
+      <point x="339" y="298" type="line"/>
+      <point x="440" y="298"/>
+    </contour>
+  </outline>
+</glyph>

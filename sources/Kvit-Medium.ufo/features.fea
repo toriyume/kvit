@@ -1,0 +1,14 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+languagesystem cyrl dflt;
+
+@digits = [uni0030 uni0031 uni0032 uni0033 uni0034 uni0035 uni0036 uni0037 uni0038 uni0039];
+@above = [uni0300 uni0301 uni0302 uni0303 uni0304 uni0306 uni0307 uni0308 uni030A uni030B uni030C];
+
+feature ccmp {
+    sub [i j uni0456 uni012F]' @above by [uni0131 uni0237 uni0456.dless uni012F.dless];
+} ccmp;
+feature calt {
+    sub @digits uni003A' @digits by colon.time;
+    sub @digits uni2013' @digits by endash.num;
+} calt;

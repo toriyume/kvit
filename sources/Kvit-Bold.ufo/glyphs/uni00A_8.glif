@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni00A8" format="2">
+  <advance width="394"/>
+  <unicode hex="00A8"/>
+  <outline>
+    <contour>
+      <point x="113" y="714" type="qcurve"/>
+      <point x="131" y="714"/>
+      <point x="145" y="705" type="qcurve"/>
+      <point x="158" y="697"/>
+      <point x="166" y="684" type="qcurve"/>
+      <point x="175" y="670"/>
+      <point x="175" y="652" type="qcurve"/>
+      <point x="175" y="635"/>
+      <point x="167" y="621" type="qcurve"/>
+      <point x="158" y="607"/>
+      <point x="145" y="599" type="qcurve"/>
+      <point x="131" y="590"/>
+      <point x="113" y="590" type="qcurve"/>
+      <point x="96" y="590"/>
+      <point x="82" y="598" type="qcurve"/>
+      <point x="68" y="607"/>
+      <point x="59" y="621" type="qcurve"/>
+      <point x="51" y="635"/>
+      <point x="51" y="652" type="qcurve"/>
+      <point x="51" y="670"/>
+      <point x="60" y="684" type="qcurve"/>
+      <point x="68" y="697"/>
+      <point x="82" y="706" type="qcurve"/>
+      <point x="96" y="714"/>
+    </contour>
+    <contour>
+      <point x="281" y="714" type="qcurve"/>
+      <point x="299" y="714"/>
+      <point x="313" y="705" type="qcurve"/>
+      <point x="326" y="697"/>
+      <point x="334" y="684" type="qcurve"/>
+      <point x="343" y="670"/>
+      <point x="343" y="652" type="qcurve"/>
+      <point x="343" y="635"/>
+      <point x="335" y="621" type="qcurve"/>
+      <point x="326" y="607"/>
+      <point x="313" y="599" type="qcurve"/>
+      <point x="299" y="590"/>
+      <point x="281" y="590" type="qcurve"/>
+      <point x="264" y="590"/>
+      <point x="250" y="598" type="qcurve"/>
+      <point x="236" y="607"/>
+      <point x="227" y="621" type="qcurve"/>
+      <point x="219" y="635"/>
+      <point x="219" y="652" type="qcurve"/>
+      <point x="219" y="670"/>
+      <point x="228" y="684" type="qcurve"/>
+      <point x="236" y="697"/>
+      <point x="250" y="706" type="qcurve"/>
+      <point x="264" y="714"/>
+    </contour>
+  </outline>
+</glyph>

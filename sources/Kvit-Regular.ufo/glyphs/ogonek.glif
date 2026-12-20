@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonek" format="2">
+  <advance width="264"/>
+  <unicode hex="02DB"/>
+  <outline>
+    <contour>
+      <point x="181" y="0" type="line"/>
+      <point x="113" y="-47"/>
+      <point x="113" y="-89" type="qcurve"/>
+      <point x="113" y="-121"/>
+      <point x="144" y="-121" type="qcurve"/>
+      <point x="167" y="-121"/>
+      <point x="190" y="-105" type="qcurve"/>
+      <point x="204" y="-139" type="line"/>
+      <point x="171" y="-163"/>
+      <point x="135" y="-163" type="qcurve"/>
+      <point x="60" y="-163"/>
+      <point x="60" y="-94" type="qcurve"/>
+      <point x="60" y="-49"/>
+      <point x="126" y="0" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Z" format="2">
+  <advance width="676"/>
+  <unicode hex="005A"/>
+  <anchor x="338" y="788" name="base0302"/>
+  <anchor x="338" y="788" name="base0303"/>
+  <anchor x="338" y="788" name="base0304"/>
+  <anchor x="338" y="788" name="base0306"/>
+  <anchor x="338" y="788" name="base0307"/>
+  <anchor x="338" y="788" name="base0308"/>
+  <anchor x="338" y="788" name="base030A"/>
+  <anchor x="338" y="788" name="base030B"/>
+  <anchor x="338" y="788" name="base030C"/>
+  <anchor x="338" y="-64" name="base0326"/>
+  <anchor x="338" y="0" name="base0327"/>
+  <anchor x="646" y="8" name="base0328"/>
+  <anchor x="338" y="768" name="base0301"/>
+  <outline>
+    <contour>
+      <point x="42" y="708" type="line"/>
+      <point x="636" y="708" type="line"/>
+      <point x="636" y="609" type="line"/>
+      <point x="226" y="125" type="line"/>
+      <point x="646" y="125" type="line"/>
+      <point x="646" y="0" type="line"/>
+      <point x="30" y="0" type="line"/>
+      <point x="30" y="99" type="line"/>
+      <point x="442" y="583" type="line"/>
+      <point x="42" y="583" type="line"/>
+    </contour>
+  </outline>
+</glyph>

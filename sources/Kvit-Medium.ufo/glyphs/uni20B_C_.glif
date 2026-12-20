@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni20BC" format="2">
+  <advance width="748"/>
+  <unicode hex="20BC"/>
+  <outline>
+    <contour>
+      <point x="34" y="0" type="line"/>
+      <point x="34" y="554"/>
+      <point x="330" y="600" type="qcurve"/>
+      <point x="330" y="708" type="line"/>
+      <point x="418" y="708" type="line"/>
+      <point x="418" y="600" type="line"/>
+      <point x="714" y="554"/>
+      <point x="714" y="0" type="qcurve"/>
+      <point x="620" y="0" type="line"/>
+      <point x="620" y="444"/>
+      <point x="418" y="510" type="qcurve"/>
+      <point x="418" y="0" type="line"/>
+      <point x="330" y="0" type="line"/>
+      <point x="330" y="510" type="line"/>
+      <point x="128" y="444"/>
+      <point x="128" y="0" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

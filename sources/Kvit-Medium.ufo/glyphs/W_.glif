@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="W" format="2">
+  <advance width="1072"/>
+  <unicode hex="0057"/>
+  <anchor x="536" y="788" name="base0302"/>
+  <anchor x="536" y="788" name="base0303"/>
+  <anchor x="536" y="788" name="base0304"/>
+  <anchor x="536" y="788" name="base0306"/>
+  <anchor x="536" y="788" name="base0307"/>
+  <anchor x="536" y="788" name="base0308"/>
+  <anchor x="536" y="788" name="base030A"/>
+  <anchor x="536" y="788" name="base030B"/>
+  <anchor x="536" y="788" name="base030C"/>
+  <anchor x="536" y="-64" name="base0326"/>
+  <anchor x="1009" y="0" name="base0327"/>
+  <anchor x="822" y="8" name="base0328"/>
+  <anchor x="536" y="768" name="base0301"/>
+  <outline>
+    <contour>
+      <point x="18" y="708" type="line"/>
+      <point x="122" y="708" type="line"/>
+      <point x="295" y="131" type="line"/>
+      <point x="494" y="545" type="line"/>
+      <point x="578" y="545" type="line"/>
+      <point x="777" y="131" type="line"/>
+      <point x="950" y="708" type="line"/>
+      <point x="1054" y="708" type="line"/>
+      <point x="822" y="0" type="line"/>
+      <point x="732" y="0" type="line"/>
+      <point x="536" y="417" type="line"/>
+      <point x="340" y="0" type="line"/>
+      <point x="250" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

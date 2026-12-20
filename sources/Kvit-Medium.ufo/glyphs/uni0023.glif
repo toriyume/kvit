@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0023" format="2">
+  <advance width="631"/>
+  <unicode hex="0023"/>
+  <outline>
+    <contour>
+      <point x="229" y="505" type="line"/>
+      <point x="294" y="505" type="line"/>
+      <point x="219" y="-5" type="line"/>
+      <point x="154" y="-5" type="line"/>
+    </contour>
+    <contour>
+      <point x="412" y="505" type="line"/>
+      <point x="477" y="505" type="line"/>
+      <point x="402" y="-5" type="line"/>
+      <point x="337" y="-5" type="line"/>
+    </contour>
+    <contour>
+      <point x="100" y="130" type="line"/>
+      <point x="100" y="194" type="line"/>
+      <point x="500" y="194" type="line"/>
+      <point x="500" y="130" type="line"/>
+    </contour>
+    <contour>
+      <point x="131" y="306" type="line"/>
+      <point x="131" y="370" type="line"/>
+      <point x="531" y="370" type="line"/>
+      <point x="531" y="306" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>org.kvit.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

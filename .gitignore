@@ -1,0 +1,15 @@
+/build/
+/dist/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+.env
+.env.*
+.idea/
+.vscode/

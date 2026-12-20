@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Y" format="2">
+  <advance width="708"/>
+  <unicode hex="0059"/>
+  <anchor x="354" y="788" name="base0302"/>
+  <anchor x="354" y="788" name="base0303"/>
+  <anchor x="354" y="788" name="base0304"/>
+  <anchor x="354" y="788" name="base0306"/>
+  <anchor x="354" y="788" name="base0307"/>
+  <anchor x="354" y="788" name="base0308"/>
+  <anchor x="354" y="788" name="base030A"/>
+  <anchor x="354" y="788" name="base030B"/>
+  <anchor x="354" y="788" name="base030C"/>
+  <anchor x="354" y="-64" name="base0326"/>
+  <anchor x="354" y="0" name="base0327"/>
+  <anchor x="402" y="8" name="base0328"/>
+  <anchor x="354" y="768" name="base0301"/>
+  <outline>
+    <contour>
+      <point x="18" y="708" type="line"/>
+      <point x="135" y="708" type="line"/>
+      <point x="354" y="387" type="line"/>
+      <point x="573" y="708" type="line"/>
+      <point x="690" y="708" type="line"/>
+      <point x="402" y="293" type="line"/>
+      <point x="402" y="0" type="line"/>
+      <point x="306" y="0" type="line"/>
+      <point x="306" y="293" type="line"/>
+    </contour>
+  </outline>
+</glyph>
