@@ -27,3 +27,11 @@ The build writes four static fonts and the license and authors files to `build/k
 ## License
 
 Kvit is licensed under the [SIL Open Font License 1.1](OFL.txt). See [AUTHORS.txt](AUTHORS.txt) for credits.
+
+## Continuous checks
+
+[Build and check Kvit](https://github.com/toriyume/kvit/actions/workflows/build.yml) runs on pushes and pull requests to main. You can also start it manually. After building, run `python check.py` to compare all four fonts byte for byte with the tracked copies and check family metadata, character coverage and layout features.
+
+CI also runs Fontspector 1.9.3 with the Google Fonts profile. The full report records warnings and failures. Only the known version-format failures for development version 0.362 are allowed. A successful build does not mean the family is ready for Google Fonts submission.
+
+The run keeps the JSON report and, on success, the four TTFs with the license and credits for seven days. It does not publish a release.

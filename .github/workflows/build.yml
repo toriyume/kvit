@@ -1,0 +1,50 @@
+name: Build and check Kvit
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Build four static fonts
+        run: |
+          python -m pip install --only-binary=:all: -r requirements.txt
+          python build.py
+          python check.py
+      - name: Check Google Fonts profile
+        shell: bash
+        run: |
+          archive="$RUNNER_TEMP/fontspector.tar.gz"
+          curl -fsSL --retry 3 -o "$archive" https://github.com/fonttools/fontspector/releases/download/fontspector-v1.9.3/fontspector-1.9.3-x86_64-unknown-linux-gnu.tar.gz
+          echo "4e2c04c91ed9961786e038dca51ce793ab730596255807eeb13e8fa55ac3ca52  $archive" | sha256sum -c -
+          tar -xzf "$archive" -C "$RUNNER_TEMP" --strip-components=1 fontspector-dev-x86_64-unknown-linux-gnu/fontspector
+          "$RUNNER_TEMP/fontspector" -p googlefonts --error-code-on fatal --json build/report.json build/kvit/*
+          python check.py build/report.json
+      - name: Save QA report
+        if: always() && hashFiles('build/report.json') != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: kvit-qa
+          path: build/report.json
+          retention-days: 7
+      - name: Save verified fonts and license
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: kvit-ttf
+          path: build/kvit/
+          if-no-files-found: error
+          retention-days: 7
