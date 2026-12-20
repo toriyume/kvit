@@ -60,8 +60,7 @@
       <point x="295" y="168"/>
       <point x="295" y="145" type="qcurve"/>
       <point x="295" y="93"/>
-      <point x="245" y="69" type="qcurve"/>
-      <point x="245" y="61" type="line"/>
+      <point x="235" y="64" type="qcurve"/>
       <point x="266" y="54"/>
       <point x="281" y="41" type="qcurve"/>
       <point x="295" y="27"/>

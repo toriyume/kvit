@@ -17,7 +17,6 @@
   <anchor x="286" y="565" name="base0301"/>
   <outline>
     <contour>
-      <point x="28" y="490" type="line"/>
       <point x="129" y="505" type="line"/>
       <point x="131" y="496" type="line"/>
       <point x="167" y="277"/>

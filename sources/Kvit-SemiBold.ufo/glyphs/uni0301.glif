@@ -8,8 +8,7 @@
     <contour>
       <point x="-88" y="-7" type="line"/>
       <point x="-2" y="129" type="line"/>
-      <point x="98" y="129" type="line"/>
-      <point x="103" y="117" type="line"/>
+      <point x="103" y="129" type="line"/>
       <point x="-6" y="-7" type="line"/>
     </contour>
   </outline>

@@ -17,17 +17,15 @@
   <anchor x="364" y="768" name="base0301"/>
   <outline>
     <contour>
-      <point x="26" y="708" type="line"/>
+      <point x="18" y="708" type="line"/>
       <point x="149" y="708" type="line"/>
       <point x="364" y="403" type="line"/>
       <point x="579" y="708" type="line"/>
-      <point x="702" y="708" type="line"/>
-      <point x="710" y="693" type="line"/>
+      <point x="710" y="708" type="line"/>
       <point x="422" y="292" type="line"/>
       <point x="422" y="0" type="line"/>
       <point x="306" y="0" type="line"/>
       <point x="306" y="292" type="line"/>
-      <point x="18" y="693" type="line"/>
     </contour>
   </outline>
 </glyph>
