@@ -2,3 +2,4 @@ fonttools==4.69.1
 ufoLib2==0.19.1
 ufo2ft==3.11.0
 uharfbuzz==0.57.0
+brotli==1.2.0

@@ -11,6 +11,20 @@ Download a static TrueType font from [fonts/ttf](fonts/ttf). Each weight contain
 > Мистецька Україна · Кераміка, льон і дерево<br>
 > Ukrainian craft fair · 12–15 September
 
+## Use Kvit on the web
+
+Download **kvit-web** from a successful [Actions run](https://github.com/toriyume/kvit/actions/workflows/build.yml) or run `python web.py` after the static build. Copy the contents of `build/web/` to `/fonts/kvit/` on your server. Keep the CSS, all four WOFF2 files, license and credits together.
+
+```html
+<link rel="stylesheet" href="/fonts/kvit/kvit.css">
+```
+
+```css
+h1 { font-family: "Kvit", sans-serif; font-weight: 600; }
+```
+
+Each WOFF2 includes every encoded character in the corresponding TTF. See [Google Fonts subset checks](WEB-COVERAGE.md) for the separate API coverage test.
+
 ## Edit and build
 
 The four editable UFO 3 sources in [sources](sources) were reconstructed from the project's static 0.358 fonts and subsequently revised. Each weight is independent. Preserve quadratic curves, contour direction, anchors and the custom org.kvit keys when editing.
@@ -34,4 +48,4 @@ Kvit is licensed under the [SIL Open Font License 1.1](OFL.txt). See [AUTHORS.tx
 
 CI also runs Fontspector 1.9.3 with the Google Fonts profile. The full report records warnings and failures. Only the known version-format failures for development version 0.363 are allowed. A successful build does not mean the family is ready for Google Fonts submission.
 
-The run keeps the JSON report and, on success, the four TTFs with the license and credits for seven days. It does not publish a release.
+The run keeps the JSON report and, on success, the TTF and WOFF2 packages with the license and credits for seven days. It does not publish a release.
